@@ -19,6 +19,10 @@ unofficial.
 - Follow `COMMUNITY_RULES.md` and `BRAND.md`
 - Never add official church / school / org logos or design elements without
   permission
+- **Logo is Soft Title wordmark** from `public/brand/` (Drive Branding kit) —
+  use the SVG in nav/hero; do not invent alternate marks
+- **Never render Hebrew script** in UI, logos, mocks, or copy; explain meaning
+  in English only
 - Do not build product/service catalog features
 - Keep listings community-gated; site remains publicly browsable
 - Do not rename the product away from **Avoda** without Bryan’s go
