@@ -1,13 +1,6 @@
 import { defineCollection, z } from 'astro:content';
 import { glob } from 'astro/loaders';
 
-const affiliation = z.enum([
-	'MGC Main',
-	'MGC Global',
-	'MGCNLCA',
-	'MGCNLCA Alumni Community',
-]);
-
 const categories = defineCollection({
 	loader: glob({ pattern: '**/*.md', base: './src/content/categories' }),
 	schema: z.object({
@@ -23,7 +16,8 @@ const businesses = defineCollection({
 		name: z.string(),
 		category: z.string(),
 		summary: z.string(),
-		affiliation: z.array(affiliation).min(1),
+		/** Free-form community tags (church, alumni network, fellowship, etc.). */
+		community: z.array(z.string().min(1)).min(1),
 		website: z.string().url().optional(),
 		contact: z.string().optional(),
 		location: z.string().optional(),

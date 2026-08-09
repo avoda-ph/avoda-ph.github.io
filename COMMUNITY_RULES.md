@@ -1,27 +1,28 @@
 # Community rules — Avoda
 
 **Avoda** is a **community-run**, **unofficial** directory of people and
-businesses under the MGC umbrella (MGC Main, MGC Global, MGCNLCA, and the
-MGCNLCA Alumni Community).
+businesses in the broader Christian / faith community — Philippines-first,
+work-as-worship posture. It is **not** limited to one church or school network.
 
-The product name is **Avoda** (no MGC in the brand title). The audience remains
-the MGC community. See [BRAND.md](./BRAND.md).
+The product name is **Avoda**. See [BRAND.md](./BRAND.md).
 
 ## Rules
 
-1. **Must be limited to people actively affiliated with MGC / MGCNLCA.**  
-   Listings are for businesses and professionals run by people with active
-   affiliation to MGC Main, MGC Global, MGCNLCA, and/or the MGCNLCA Alumni
-   Community. Do not list unaffiliated businesses.
+1. **Listings are for faith-community professionals and businesses.**  
+   Businesses and professionals listed here should be run by people who are
+   part of the Christian / faith community and share Avoda’s *avodah* posture
+   (work as worship / service). Community stewards may verify listings before
+   they go live. Do not treat this as an open classifieds board for unrelated
+   sellers.
 
 2. **Anyone can access the site / directory.**  
    The marketplace is public. Visitors do not need affiliation to browse
    categories or business pages.
 
-3. **We must never use official MGC or MGCNLCA logos or design elements.**  
-   Branding, visuals, and copy must stay clearly unofficial. Do not reuse
-   official seals, wordmarks, color systems, or other protected design assets
-   from MGC or MGCNLCA.
+3. **No borrowed official branding.**  
+   Branding, visuals, and copy must stay clearly unofficial and Avoda-owned.
+   Do not reuse official seals, wordmarks, or protected design systems from
+   churches, schools, or other organizations without explicit permission.
 
 ## Features (product scope)
 
@@ -37,7 +38,9 @@ the MGC community. See [BRAND.md](./BRAND.md).
 
 ## Provenance
 
-Scoped from Slack `#mgc-directory` (2026-08-09), Bryan Chug. Product name
-**Avoda** locked in the same channel (2026-08-09). Site source lives in this
-repo under the [avoda-ph/avoda-workspace](https://github.com/avoda-ph/avoda-workspace)
+Scoped from Slack `#mgc-directory` / `#avoda` (2026-08-09), Bryan Chug.
+Product name **Avoda** locked the same day. Audience broadened beyond a
+single church/school umbrella per Slack `#avoda` `1786273309.595469`. Site
+source lives in this repo under the
+[avoda-ph/avoda-workspace](https://github.com/avoda-ph/avoda-workspace)
 umbrella; the former personal repo is discontinued.

@@ -8,14 +8,14 @@ Hebrew *avodah* (עבודה), spelled here **Avoda**: **work**, **worship**, and
 **service** as one idea. The marketplace is where community members’ work is
 shared and supported.
 
-## Positioning (locked 2026-08-09)
+## Positioning (locked 2026-08-09; broadened same day)
 
 | Surface | Rule |
 | --- | --- |
-| **Brand name** | **Avoda** — no “MGC”, “New Life”, or school coding in the title |
-| **Audience** | Still the **MGC community** (MGC Main, MGC Global, MGCNLCA, MGCNLCA Alumni Community) |
-| **Official status** | **Unofficial** — community-run; not operated by MGC or MGCNLCA |
-| **Visuals** | Never use official MGC / MGCNLCA logos or design elements |
+| **Brand name** | **Avoda** — faith-and-work marketplace identity; not a church or school brand |
+| **Audience** | Broader **Christian / faith community** (Philippines-first) — people and businesses who share the *avodah* posture of work as worship. Not limited to one church or school network. |
+| **Official status** | **Unofficial** — community-run; not operated by any church, school, or denomination |
+| **Visuals** | Use original Avoda visuals only. Do not reuse official church, school, or org logos or design systems without explicit permission |
 
 ## Public URL (interim)
 
@@ -31,8 +31,8 @@ Provenance: Slack `#avoda` — Bryan Chug, 2026-08-09 (`let’s use avoda.hvn.ph
 
 ## Suggested one-liner
 
-> **Avoda** — a community marketplace for people actively affiliated with the
-> MGC family. Unofficial. Work as worship.
+> **Avoda** — a community marketplace for Christian professionals and businesses.
+> Unofficial. Work as worship.
 
 Short day-to-day: **Avoda**. Optional longer lockup: **Avoda Market** /
 **Avoda Marketplace** if a two-word form helps in UI.
@@ -40,6 +40,8 @@ Short day-to-day: **Avoda**. Optional longer lockup: **Avoda Market** /
 ## Provenance
 
 Slack `#mgc-directory` / `#avoda` — Bryan Chug locked the name **Avoda**
-(2026-08-09). Canonical home is
+(2026-08-09). Same-day course-correct: democratize beyond a single church /
+school umbrella so the public site is not MGC-specific
+(`1786273309.595469`). Canonical home is
 [avoda-ph/avoda-workspace](https://github.com/avoda-ph/avoda-workspace);
 `bryanchug/unofficial-mgc-community-marketplace` is discontinued.
