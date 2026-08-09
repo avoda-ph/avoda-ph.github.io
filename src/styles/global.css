@@ -81,15 +81,15 @@ p {
 .brand-mark {
 	display: inline-flex;
 	flex-direction: column;
-	gap: 0.15rem;
+	gap: 0.2rem;
 	color: inherit;
 	text-decoration: none;
 }
 
-.brand-mark strong {
-	font-family: var(--font-display);
-	font-size: 1.15rem;
-	font-weight: 600;
+.brand-wordmark {
+	display: block;
+	width: auto;
+	height: 1.55rem;
 }
 
 .brand-mark span {
@@ -133,6 +133,17 @@ p {
 	font-size: clamp(2.4rem, 6vw, 4.2rem);
 	max-width: 12ch;
 	margin-bottom: 0.55rem;
+}
+
+.hero-brand {
+	max-width: none;
+	margin-bottom: 0.85rem;
+}
+
+.hero-wordmark {
+	display: block;
+	width: min(100%, 22rem);
+	height: auto;
 }
 
 .hero-lead {

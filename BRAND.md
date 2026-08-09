@@ -4,9 +4,11 @@
 
 ## Meaning
 
-Hebrew *avodah* (עבודה), spelled here **Avoda**: **work**, **worship**, and
+From Hebrew *avodah*, spelled here **Avoda**: **work**, **worship**, and
 **service** as one idea. The marketplace is where community members’ work is
 shared and supported.
+
+Explain meaning in **English only** on product surfaces (see Visual rules).
 
 ## Positioning (locked 2026-08-09; broadened same day)
 
@@ -16,6 +18,26 @@ shared and supported.
 | **Audience** | Broader **Christian / faith community** (Philippines-first) — people and businesses who share the *avodah* posture of work as worship. Not limited to one church or school network. |
 | **Official status** | **Unofficial** — community-run; not operated by any church, school, or denomination |
 | **Visuals** | Use original Avoda visuals only. Do not reuse official church, school, or org logos or design systems without explicit permission |
+
+## Visual / logo (locked 2026-08-09)
+
+| Surface | Rule |
+| --- | --- |
+| **Lane** | **Stone & Olive** — Olive `#555F3C` / `#4A5D3F`, Warm Stone `#E8E0D4` / icon tile `#F0E6DA`, Deep Ink `#1C1B19`, Soft Clay `#C4A484` |
+| **Logo** | **Soft Title wordmark** (title-case serif **Avoda**) from Google Drive Branding kit |
+| **Icon** | Drive `Icon.png` — solid Warm Stone tile (no mark). Used as favicon / apple-touch until a denser icon ships |
+| **Hebrew script** | **Do not use.** Never render Hebrew characters in logos, UI, mocks, or marketing. Use English (“work / worship / service”, “work as worship”) |
+
+### Asset paths (website)
+
+| Asset | Path |
+| --- | --- |
+| Wordmark (UI) | [`public/brand/avoda-wordmark.svg`](./public/brand/avoda-wordmark.svg) |
+| Wordmark (Drive original) | [`public/brand/avoda-wordmark-full.svg`](./public/brand/avoda-wordmark-full.svg) |
+| Wordmark PNG | [`public/brand/avoda-wordmark.png`](./public/brand/avoda-wordmark.png) · [`@2x`](./public/brand/avoda-wordmark@2x.png) |
+| Icon | [`public/brand/icon.png`](./public/brand/icon.png) · [`/icon.png`](./public/icon.png) |
+
+Provenance: Avoda Google Drive → `Branding/` (Bryan Chug, 2026-08-09). Soft Title preference + no-Hebrew lock (Slack `#avoda`, Shyra Chug).
 
 ## Public URL (interim)
 
