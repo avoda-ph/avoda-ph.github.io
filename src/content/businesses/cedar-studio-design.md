@@ -2,11 +2,11 @@
 name: Cedar Studio Design
 category: creative-and-media
 summary: Brand and print design for small businesses.
-affiliation:
-  - MGC Main
+community:
+  - Faith community
 website: https://example.com/cedar-studio
 location: Taguig
-owner: Sample listing (replace with real affiliate)
+owner: Sample listing (replace with real community member)
 ---
 
 Sample seed listing. Outlinks go to the business’s own site — this directory

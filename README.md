@@ -1,6 +1,7 @@
 # Avoda website
 
-Astro static site for **Avoda** — the unofficial community marketplace.
+Astro static site for **Avoda** — the unofficial community marketplace for
+Christian professionals and businesses (Philippines-first).
 
 **Canonical workspace:** [avoda-ph/avoda-workspace](https://github.com/avoda-ph/avoda-workspace)  
 **Public URL (interim):** https://avoda.hvn.ph
@@ -11,9 +12,11 @@ See [BRAND.md](./BRAND.md) and [COMMUNITY_RULES.md](./COMMUNITY_RULES.md).
 
 ## Community rules (summary)
 
-1. Listings are limited to people **actively affiliated** with MGC / MGCNLCA (and related orgs).
+1. Listings are for people in the **Christian / faith community** who share
+   Avoda’s work-as-worship posture (community-verified).
 2. **Anyone** may access / browse the site.
-3. **Never** use official MGC or MGCNLCA logos or design elements.
+3. Use **original Avoda visuals** only — do not borrow official church, school,
+   or org logos without permission.
 
 ## Features
 
@@ -69,8 +72,8 @@ Create `src/content/businesses/<slug>.md`:
 name: Example Business
 category: food-and-beverage   # must match a category slug
 summary: One-line description
-affiliation:
-  - MGCNLCA Alumni Community
+community:
+  - Local church community
 website: https://example.com   # optional outlink
 contact: hello@example.com     # optional
 location: Metro Manila         # optional
@@ -80,12 +83,8 @@ owner: Jane D.                 # optional
 Longer notes for the business page (optional).
 ```
 
-`affiliation` must be one or more of:
-
-- `MGC Main`
-- `MGC Global`
-- `MGCNLCA`
-- `MGCNLCA Alumni Community`
+`community` is one or more free-form labels (church, alumni network, workplace
+fellowship, etc.). Prefer warm, specific tags over a fixed org enum.
 
 ## Analytics
 
@@ -94,5 +93,5 @@ When unset, no analytics script is injected.
 
 ## Branding note
 
-Product name is **Avoda**. Use original visuals only. Do not copy official MGC /
-MGCNLCA marks, seals, or design systems into this repo or the live site.
+Product name is **Avoda**. Use original visuals only. Do not copy official
+church, school, or org marks into this repo or the live site without permission.

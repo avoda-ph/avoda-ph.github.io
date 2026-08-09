@@ -34,7 +34,7 @@ const { Content } = await render(business);
 		<h1>{business.data.name}</h1>
 		<p class="hero-lead">{business.data.summary}</p>
 		<div class="meta-row">
-			{business.data.affiliation.map((item) => <span class="chip">{item}</span>)}
+			{business.data.community.map((item) => <span class="chip">{item}</span>)}
 		</div>
 		{
 			business.data.website ? (
