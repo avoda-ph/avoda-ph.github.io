@@ -4,9 +4,11 @@
 
 ## Meaning
 
-Hebrew *avodah* (עבודה), spelled here **Avoda**: **work**, **worship**, and
+From Hebrew *avodah*, spelled here **Avoda**: **work**, **worship**, and
 **service** as one idea. The marketplace is where community members’ work is
 shared and supported.
+
+Explain meaning in **English only** on product surfaces (never render Hebrew script).
 
 ## Positioning (locked 2026-08-09; broadened same day)
 
@@ -16,6 +18,18 @@ shared and supported.
 | **Audience** | Broader **Christian / faith community** (Philippines-first) — people and businesses who share the *avodah* posture of work as worship. Not limited to one church or school network. |
 | **Official status** | **Unofficial** — community-run; not operated by any church, school, or denomination |
 | **Visuals** | Use original Avoda visuals only. Do not reuse official church, school, or org logos or design systems without explicit permission |
+
+## Visual / logo (locked 2026-08-09)
+
+| Surface | Rule |
+| --- | --- |
+| **Lane** | **Stone & Olive** — Olive `#555F3C`, Warm Stone `#E8E0D4`, Deep Ink `#1C1B19`, Soft Clay `#C4A484` |
+| **Logo** | **Wordmark only — Soft Title**: title-case serif **Avoda** (no icon mark in nav or hero) |
+| **Assets** | Site copies in `public/brand/` from workspace `branding/2026/` (Drive sync). Primary: `avoda-wordmark.svg` |
+| **Hebrew script** | **Do not use.** Never render Hebrew characters in logos, UI, mocks, or marketing. Use English (“work / worship / service”, “work as worship”) |
+
+Provenance: Slack `#avoda` — Soft Title preference + no-Hebrew lock (Shyra Chug, 2026-08-09); production SVG from Avoda Google Drive `Branding/`.
+Official kit: workspace `branding/2026/` · rules: `branding/BRAND_RULES.md`.
 
 ## Public URL (interim)
 

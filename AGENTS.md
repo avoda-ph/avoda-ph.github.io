@@ -19,10 +19,15 @@ unofficial.
 - Follow `COMMUNITY_RULES.md` and `BRAND.md`
 - Never add official church / school / org logos or design elements without
   permission
+- **Logo is Soft Title wordmark only** (`public/brand/avoda-wordmark.svg`) — no
+  icon mark in nav or hero
+- **Never render Hebrew script** in UI, logos, mocks, or copy; explain meaning
+  in English only
 - Do not build product/service catalog features
 - Keep listings community-gated; site remains publicly browsable
 - Do not rename the product away from **Avoda** without Bryan’s go
 - Do not reintroduce MGC-only (or any single-org) framing on public surfaces
+- Prefer syncing brand assets from workspace `branding/2026/` (Drive source)
 
 ## Useful commands
 

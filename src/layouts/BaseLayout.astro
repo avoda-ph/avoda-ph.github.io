@@ -22,15 +22,17 @@ const pageTitle = title === 'Avoda' ? title : `${title} · Avoda`;
 	<head>
 		<meta charset="utf-8" />
 		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="icon" href="/favicon.ico" />
+		<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+		<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
 		<meta name="viewport" content="width=device-width, initial-scale=1" />
 		<meta name="generator" content={Astro.generator} />
 		<meta name="description" content={description} />
+		<meta name="theme-color" content="#E8E0D4" />
 		<meta name="robots" content="index,follow" />
 		<link rel="preconnect" href="https://fonts.googleapis.com" />
 		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 		<link
-			href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;550;650;700&family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&display=swap"
+			href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Source+Sans+3:wght@400;550;650;700&display=swap"
 			rel="stylesheet"
 		/>
 		<title>{pageTitle}</title>
@@ -38,8 +40,14 @@ const pageTitle = title === 'Avoda' ? title : `${title} · Avoda`;
 	</head>
 	<body>
 		<header class="site-shell site-header">
-			<a class="brand-mark" href="/">
-				<strong>Avoda</strong>
+			<a class="brand-mark" href="/" aria-label="Avoda home">
+				<img
+					class="brand-wordmark"
+					src="/brand/avoda-wordmark.svg"
+					alt="Avoda"
+					width="156"
+					height="65"
+				/>
 				<span>Work · worship · service · unofficial community marketplace</span>
 			</a>
 			<nav class="nav-links" aria-label="Primary">
@@ -57,6 +65,15 @@ const pageTitle = title === 'Avoda' ? title : `${title} · Avoda`;
 		</main>
 
 		<footer class="site-shell site-footer">
+			<p>
+				<img
+					class="footer-wordmark"
+					src="/brand/avoda-wordmark.svg"
+					alt=""
+					width="120"
+					height="50"
+				/>
+			</p>
 			<p>
 				<strong>Avoda</strong> is a community-run marketplace for Christian professionals and
 				businesses — Philippines-first, work as worship. Unofficial — not operated by any church,
