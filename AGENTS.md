@@ -19,8 +19,9 @@ unofficial.
 - Follow `COMMUNITY_RULES.md` and `BRAND.md`
 - Never add official church / school / org logos or design elements without
   permission
-- **Logo is Soft Title wordmark only** (`public/brand/avoda-wordmark.svg`) — no
-  icon mark in nav or hero
+- **Logo is wordmark only** — live site uses **Baskervville 600** text
+  (`public/fonts/Baskervville-600.ttf`); Soft Title SVGs in `public/brand/` are
+  archive/reference. No icon mark in nav or hero
 - **Never render Hebrew script** in UI, logos, mocks, or copy; explain meaning
   in English only
 - Do not build product/service catalog features

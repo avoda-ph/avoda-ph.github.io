@@ -19,16 +19,17 @@ Explain meaning in **English only** on product surfaces (never render Hebrew scr
 | **Official status** | **Unofficial** — community-run; not operated by any church, school, or denomination |
 | **Visuals** | Use original Avoda visuals only. Do not reuse official church, school, or org logos or design systems without explicit permission |
 
-## Visual / logo (locked 2026-08-09)
+## Visual / logo (locked 2026-08-09; font trial 2026-08-10)
 
 | Surface | Rule |
 | --- | --- |
 | **Lane** | **Stone & Olive** — Olive `#555F3C`, Warm Stone `#E8E0D4`, Deep Ink `#1C1B19`, Soft Clay `#C4A484` |
-| **Logo** | **Wordmark only — Soft Title**: title-case serif **Avoda** (no icon mark in nav or hero) |
-| **Assets** | Site copies in `public/brand/` from workspace `branding/2026/` (Drive sync). Primary: `avoda-wordmark.svg` |
+| **Logo** | **Wordmark only**: title-case serif **Avoda** (no icon mark in nav or hero) |
+| **Live site type** | **Baskervville 600** (self-hosted `public/fonts/Baskervville-600.ttf`) — Soft Title nearest free base trial (Slack `#avoda` 2026-08-10) |
+| **Assets** | Font-based wordmark in nav / hero / footer. Soft Title SVG copies remain in `public/brand/` as archive/reference only |
 | **Hebrew script** | **Do not use.** Never render Hebrew characters in logos, UI, mocks, or marketing. Use English (“work / worship / service”, “work as worship”) |
 
-Provenance: Slack `#avoda` — Soft Title preference + no-Hebrew lock (Shyra Chug, 2026-08-09); production SVG from Avoda Google Drive `Branding/`.
+Provenance: Soft Title preference + no-Hebrew lock (Shyra Chug, 2026-08-09); Baskervville 600 site wordmark trial (Bryan Chug, 2026-08-10).
 Official kit: workspace `branding/2026/` · rules: `branding/BRAND_RULES.md`.
 
 ## Public URL (interim)

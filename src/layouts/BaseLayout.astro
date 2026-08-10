@@ -32,7 +32,7 @@ const pageTitle = title === 'Avoda' ? title : `${title} · Avoda`;
 		<link rel="preconnect" href="https://fonts.googleapis.com" />
 		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 		<link
-			href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Source+Sans+3:wght@400;550;650;700&display=swap"
+			href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;550;650;700&display=swap"
 			rel="stylesheet"
 		/>
 		<title>{pageTitle}</title>
@@ -41,13 +41,7 @@ const pageTitle = title === 'Avoda' ? title : `${title} · Avoda`;
 	<body>
 		<header class="site-shell site-header">
 			<a class="brand-mark" href="/" aria-label="Avoda home">
-				<img
-					class="brand-wordmark"
-					src="/brand/avoda-wordmark.svg"
-					alt="Avoda"
-					width="156"
-					height="65"
-				/>
+				<span class="brand-wordmark">Avoda</span>
 				<span>Work · worship · service · unofficial community marketplace</span>
 			</a>
 			<nav class="nav-links" aria-label="Primary">
@@ -66,13 +60,7 @@ const pageTitle = title === 'Avoda' ? title : `${title} · Avoda`;
 
 		<footer class="site-shell site-footer">
 			<p>
-				<img
-					class="footer-wordmark"
-					src="/brand/avoda-wordmark.svg"
-					alt=""
-					width="120"
-					height="50"
-				/>
+				<span class="footer-wordmark" aria-hidden="true">Avoda</span>
 			</p>
 			<p>
 				<strong>Avoda</strong> is a community-run marketplace for Christian professionals and
