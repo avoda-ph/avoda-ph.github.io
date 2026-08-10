@@ -1,3 +1,11 @@
+@font-face {
+	font-family: 'Baskervville';
+	src: url('/fonts/Baskervville-600.ttf') format('truetype');
+	font-weight: 600;
+	font-style: normal;
+	font-display: swap;
+}
+
 :root {
 	/* Stone & Olive — matches workspace branding/2026 */
 	--ink: #1c1b19;
@@ -9,7 +17,9 @@
 	--amber: #c4a484;
 	--line: rgba(28, 27, 25, 0.12);
 	--shadow: 0 18px 50px rgba(85, 95, 60, 0.1);
-	--font-display: 'Fraunces', 'Bodoni Moda', Georgia, serif;
+	/* Soft Title nearest free base — Slack #avoda 2026-08-10 */
+	--font-wordmark: 'Baskervville', Georgia, 'Times New Roman', serif;
+	--font-display: 'Baskervville', Georgia, 'Times New Roman', serif;
 	--font-body: 'Source Sans 3', 'Segoe UI', sans-serif;
 	--radius: 18px;
 	--max: 1080px;
@@ -56,7 +66,7 @@ h1,
 h2,
 h3 {
 	font-family: var(--font-display);
-	font-weight: 550;
+	font-weight: 600;
 	letter-spacing: -0.02em;
 	line-height: 1.15;
 	margin: 0 0 0.5em;
@@ -88,18 +98,27 @@ p {
 }
 
 .brand-wordmark {
-	width: min(7.5rem, 36vw);
-	height: auto;
+	font-family: var(--font-wordmark);
+	font-weight: 600;
+	font-size: clamp(1.65rem, 4.2vw, 1.95rem);
+	line-height: 1;
+	letter-spacing: -0.015em;
+	color: var(--sea);
 }
 
-.brand-mark span {
+.brand-mark > span:last-child {
 	font-size: 0.78rem;
 	color: var(--ink-soft);
 }
 
 .footer-wordmark {
-	width: 6.5rem;
-	height: auto;
+	display: inline-block;
+	font-family: var(--font-wordmark);
+	font-weight: 600;
+	font-size: 1.55rem;
+	line-height: 1;
+	letter-spacing: -0.015em;
+	color: var(--sea);
 	margin-bottom: 0.35rem;
 	opacity: 0.92;
 }
@@ -131,9 +150,13 @@ p {
 }
 
 .hero-wordmark {
-	width: min(22rem, 86vw);
-	height: auto;
 	display: block;
+	font-family: var(--font-wordmark);
+	font-weight: 600;
+	font-size: clamp(3.6rem, 14vw, 5.75rem);
+	line-height: 0.95;
+	letter-spacing: -0.02em;
+	color: var(--sea);
 	animation: wordmark-in 0.85s ease both;
 }
 
@@ -141,12 +164,10 @@ p {
 	from {
 		opacity: 0;
 		transform: translateY(12px) scale(0.985);
-		filter: blur(2px);
 	}
 	to {
 		opacity: 1;
 		transform: translateY(0) scale(1);
-		filter: blur(0);
 	}
 }
 
